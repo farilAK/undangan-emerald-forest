@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>The Wedding of Qurrota & Fajar</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="no-scroll">
+    <audio id="bg-music" loop preload="auto">
+        <source src="lagu_senang.mp3" type="audio/mp3">
+    </audio>
+    
+    <div id="music-control" title="Putar Musik">
+        <i class="fas fa-play" id="music-icon"></i>
+    </div>
+
+    <div id="overlay">
+        <div class="cornice cornice-left"></div>
+        <div class="cornice cornice-right"></div>
+
+        <div class="cover-content">
+            <p class="top-text">The Wedding of</p>
+            <h1 class="cover-title animate-blur">Qurrota <span class="amp">&</span> Fajar</h1>
+            <div class="title-divider animate-blur"><span>✦</span></div>
+            
+            <div class="guest-section">
+                <p>Kepada Bapak/Ibu/Saudara/i</p>
+                <h2 id="guest-name">Nama Tamu</h2>
+                <button id="open-btn" class="btn-primary"><i class="fas fa-envelope-open"></i> Buka Undangan</button>
+            </div>
+        </div>
+        <div class="cover-bg" style="background-image: url('7.jpg');"></div>
+    </div>
+
+    <main id="main-content">
+        <section class="section-light text-center" id="hero">
+            <div class="hero-ornaments">
+                <i class="fab fa-envira o-1"></i>
+                <i class="fas fa-leaf o-2"></i>
+                <i class="fas fa-seedling o-3"></i>
+                <i class="fab fa-envira o-4"></i>
+            </div>
+
+            <p class="top-text primary-text hero-anim">TOGETHER WITH THEIR FAMILIES</p>
+            
+            <div class="hero-frame-container hero-anim">
+                <div class="hero-frame">
+                    <img src="5.jpeg" alt="Couple">
+                </div>
+                <i class="fab fa-envira frame-overlap overlap-1"></i>
+                <i class="fas fa-leaf frame-overlap overlap-2"></i>
+            </div>
+
+            <h1 class="section-title main-names hero-anim">Qurrota <span class="amp">&</span> Fajar</h1>
+            <p class="hero-desc hero-anim">Kami berharap Anda menjadi bagian dari hari istimewa kami!</p>
+
+            <div class="countdown hero-anim" id="countdown-box">
+                <div class="cd-box"><span id="days">0</span><small>Hari</small></div>
+                <div class="cd-box"><span id="hours">0</span><small>Jam</small></div>
+                <div class="cd-box"><span id="minutes">0</span><small>Menit</small></div>
+                <div class="cd-box"><span id="seconds">0</span><small>Detik</small></div>
+            </div>
+            
+            <p class="date-text hero-anim">Minggu, 15 Februari 2026</p>
+            <button id="save-date-btn" class="btn-primary hero-anim">Save The Date</button>
+        </section>
+
+        <div class="wave-divider"><svg viewBox="0 0 1440 120"><path fill="#1E5436" fill-opacity="1" d="M0,64L80,58.7C160,53,320,43,480,48C640,53,800,75,960,74.7C1120,75,1280,53,1360,42.7L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg></div>
+        
+        <section class="section-dark text-center" id="quote" style="padding: 20px 20px 40px;">
+            <div class="quote-ornament animate-box zoom-in"><i class="fab fa-pagelines"></i></div>
+            
+            <h2 class="quote-arabic animate-box fade-up">وَمِنْ ءَايٰتِهٖٓ أَنْ خَلَقَ لَكُمْ مِّنْ أَنفُسِكُمْ أَزْوٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذٰلِكَ لَءَايٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</h2>
+            
+            <p class="verse-text animate-box fade-up">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."</p>
+            
+            <p class="verse-ref animate-box fade-up">(QS. Ar-Rum: 21)</p>
+            
+            <div class="quote-ornament animate-box zoom-in" style="transform: rotate(180deg); margin-top: 30px;"><i class="fab fa-pagelines"></i></div>
+        </section>
+        
+        <div class="wave-divider bottom"><svg viewBox="0 0 1440 120"><path fill="#1E5436" fill-opacity="1" d="M0,64L80,58.7C160,53,320,43,480,48C640,53,800,75,960,74.7C1120,75,1280,53,1360,42.7L1440,32L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"></path></svg></div>
+
+        <section class="section-light text-center" id="profiles">
+            
+            <div class="hero-ornaments">
+                <i class="fab fa-envira o-1"></i>
+                <i class="fas fa-leaf o-2"></i>
+                <i class="fas fa-seedling o-3"></i>
+                <i class="fab fa-envira o-4"></i>
+            </div>
+
+            <h2 class="bismillah-text animate-box fade-up">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h2>
+            
+            <h2 class="greeting-title animate-box fade-up">Assalamu'alaikum Wr. Wb</h2>
+            <p class="greeting-text animate-box fade-up">Tanpa mengurangi rasa hormat. Kami mengundang Bapak/Ibu/Saudara/i serta Kerabat sekalian untuk menghadiri acara pernikahan kami:</p>
+
+            <div class="profile-wrapper">
+                <div class="profile-item animate-box fade-right">
+                    <div class="profile-frame-container">
+                        <div class="pill-frame small">
+                            <img src="4.jpeg" alt="Wanita">
+                        </div>
+                        <i class="fab fa-envira frame-overlap overlap-1"></i>
+                        <i class="fas fa-leaf frame-overlap overlap-2"></i>
+                    </div>
+                    <h3 class="profile-name">Qurrota A'yun</h3>
+                    <p class="profile-parents">Putri Alm. Bpk. Samsul Arif & Ibu Minartik</p>
+                    <a href="https://www.instagram.com/qurrotaynsss/" target="_blank" class="ig-link"><i class="fab fa-instagram"></i> @qurrotaynsss</a>
+                </div>
+
+                <div class="amp-divider animate-box zoom-in"><span class="amp">&</span></div>
+
+                <div class="profile-item animate-box fade-left">
+                    <div class="profile-frame-container">
+                        <div class="pill-frame small">
+                            <img src="1.jpeg" alt="Pria">
+                        </div>
+                        <i class="fab fa-envira frame-overlap overlap-1"></i>
+                        <i class="fas fa-leaf frame-overlap overlap-2"></i>
+                    </div>
+                    <h3 class="profile-name">Achmad Fajar</h3>
+                    <p class="profile-parents">Putra Bpk. Jumadi & Ibu Rokhimah</p>
+                    <a href="https://www.instagram.com/fajarachmaad/" target="_blank" class="ig-link"><i class="fab fa-instagram"></i> @fajarachmaad</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="wave-divider"><svg viewBox="0 0 1440 120"><path fill="#1E5436" fill-opacity="1" d="M0,64L80,58.7C160,53,320,43,480,48C640,53,800,75,960,74.7C1120,75,1280,53,1360,42.7L1440,32L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg></div>
+        
+        <section class="section-dark text-center" id="events" style="padding-top: 30px;">
+            <div class="quote-ornament animate-box zoom-in"><i class="fab fa-pagelines"></i></div>
+            
+            <div class="event-cards mt-4">
+                <div class="event-card animate-box fade-up">
+                    <div class="event-img-wrap">
+                        <img src="3.jpeg" alt="Akad Nikah">
+                        <div class="event-wave">
+                            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#FDFBF7" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3 class="event-type">Akad Nikah</h3>
+                        <div class="title-divider mb-3"><span>✦</span></div>
+                        <p class="event-date">Minggu, 15 Februari 2026</p>
+                        <p class="event-time">Pukul 08.00 WIB - Selesai</p>
+                        <p class="event-address">Alamat: Kediaman Mempelai Wanita</p>
+                        <a href="#" class="btn-event mt-3"><i class="fas fa-map-marker-alt"></i> Lihat Lokasi</a>
+                    </div>
+                </div>
+
+                <div class="event-card animate-box fade-up">
+                    <div class="event-img-wrap">
+                        <img src="2.jpeg" alt="Resepsi">
+                        <div class="event-wave">
+                            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="#FDFBF7" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,120L1360,120C1280,120,1120,120,960,120C800,120,640,120,480,120C320,120,160,120,80,120L0,120Z"></path></svg>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <h3 class="event-type">Resepsi</h3>
+                        <div class="title-divider mb-3"><span>✦</span></div>
+                        <p class="event-date">Minggu, 15 Februari 2026</p>
+                        <p class="event-time">Pukul 10.00 WIB - Selesai</p>
+                        <p class="event-address">Alamat: Infinity Hall</p>
+                        <a href="#" class="btn-event mt-3"><i class="fas fa-map-marker-alt"></i> Lihat Lokasi</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quote-ornament animate-box zoom-in" style="transform: rotate(180deg); margin: 40px 0;"><i class="fab fa-pagelines"></i></div>
+
+            <div class="gift-section animate-box fade-up">
+                <h2 class="section-title script-title mt-5">Amplop Digital</h2>
+                <p>Doa Restu Anda merupakan karunia yang sangat berarti bagi kami. Dan jika memberi adalah ungkapan tanda kasih Anda, Anda dapat memberi kado secara cashless.</p>
+                <button id="show-gift-btn" class="btn-white mt-3"><i class="fas fa-gift"></i> Kirim Hadiah</button>
+            </div>
+        </section>
+        <div class="wave-divider"><svg viewBox="0 0 1440 120"><path fill="#1E5436" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"></path></svg></div>
+
+        <section class="section-light text-center" id="story">
+            <div class="hero-ornaments">
+                <i class="fab fa-envira o-1"></i>
+                <i class="fas fa-leaf o-2"></i>
+                <i class="fas fa-seedling o-3"></i>
+                <i class="fab fa-envira o-4"></i>
+            </div>
+
+            <div class="quote-ornament animate-box zoom-in"><i class="fas fa-heart"></i></div>
+            <h2 class="section-title script-title primary-text animate-box fade-up">Our Journey</h2>
+            <div class="title-divider animate-box fade-up"><span>✦</span></div>
+
+            <div class="timeline mt-5">
+                <div class="tl-item animate-box fade-up">
+                    <div class="tl-dot"><i class="fas fa-star"></i></div>
+                    <div class="tl-card">
+                        <div class="tl-year">2015</div>
+                        <h4 class="tl-title">Awal Pertemuan</h4>
+                        <p class="tl-desc">Tahun 2015 menjadi awal cerita kami. Bertemu pertama kali saat masih duduk di bangku SMA dan berada di kelas yang sama.</p>
+                    </div>
+                </div>
+                <div class="tl-item animate-box fade-up">
+                    <div class="tl-dot"><i class="fas fa-heart"></i></div>
+                    <div class="tl-card">
+                        <div class="tl-year">2017</div>
+                        <h4 class="tl-title">Menjalin Hubungan</h4>
+                        <p class="tl-desc">Pada tanggal 15 Juni 2017 kami memutuskan untuk menjalin hubungan setelah kebersamaan berubah menjadi rasa.</p>
+                    </div>
+                </div>
+                <div class="tl-item animate-box fade-up">
+                    <div class="tl-dot"><i class="fas fa-gem"></i></div>
+                    <div class="tl-card">
+                        <div class="tl-year">2025</div>
+                        <h4 class="tl-title">Lamaran</h4>
+                        <p class="tl-desc">Setelah bertahun-tahun berjalan bersama, kami sepakat melangkah ke tahap yang lebih serius melalui lamaran pada 24 Agustus 2025.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-divider animate-box zoom-in">
+                <span></span><i class="fab fa-pagelines"></i><span></span>
+            </div>
+        </section>
+
+        <section class="section-light text-center" id="gallery" style="padding-top: 0;">
+            
+            <div class="hero-ornaments">
+                <i class="fab fa-envira o-1"></i>
+                <i class="fas fa-leaf o-2"></i>
+                <i class="fas fa-seedling o-3"></i>
+                <i class="fab fa-envira o-4"></i>
+            </div>
+
+            <h2 class="section-title script-title primary-text animate-box fade-up">Galeri Foto</h2>
+            <div class="title-divider animate-box fade-up"><span>✦</span></div>
+            
+            <p class="gallery-desc animate-box fade-up">Tidak ada yang spesial dalam cerita kami. Tapi kami sangat spesial untuk satu sama lain. Dan Kami bersyukur dipertemukan Allah diwaktu terbaik.</p>
+            
+            <div class="photo-masonry mt-4">
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.1s;"><img src="1.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.2s;"><img src="2.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.3s;"><img src="3.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.4s;"><img src="4.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.5s;"><img src="5.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.6s;"><img src="1.jpeg"></div>
+                <div class="masonry-item animate-box zoom-in" style="transition-delay: 0.7s;"><img src="2.jpeg"></div>
+            </div>
+
+            <div class="journey-divider animate-box zoom-in" style="margin-top: 40px; padding-bottom: 20px;">
+                <span></span><i class="fab fa-pagelines"></i><span></span>
+            </div>
+        </section>
+
+        <section class="section-dark text-center" id="rsvp" style="padding-top: 40px; padding-bottom: 120px;">
+            
+            <div class="quote-ornament animate-box zoom-in"><i class="fas fa-envelope-open-text"></i></div>
+            
+            <h2 class="section-title script-title animate-box fade-up" style="color: var(--gold); margin-bottom: 5px;">Ucapkan Sesuatu</h2>
+            <p class="animate-box fade-up" style="margin-bottom: 30px;">Berikan Ucapan & Doa Restu</p>
+
+            <div class="rsvp-stats animate-box fade-up">
+                <div class="stat-box hadir">
+                    <h3 id="count-hadir">0</h3>
+                    <p>Hadir</p>
+                </div>
+                <div class="stat-box tidak">
+                    <h3 id="count-tidak">0</h3>
+                    <p>Tidak Hadir</p>
+                </div>
+            </div>
+
+            <form id="rsvp-form" class="rsvp-form mt-4 animate-box fade-up">
+                <input type="text" id="nama" name="nama" placeholder="Nama" required autocomplete="off">
+                <p class="warning-text">Mohon maaf! Khusus untuk tamu undangan</p>
+                
+                <textarea id="ucapan" name="ucapan" rows="4" placeholder="Tuliskan ucapan dan doa restu..." required></textarea>
+                
+                <div class="select-wrapper">
+                    <select id="status" name="status">
+                        <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Tidak Hadir">Tidak Hadir</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="btn-kirim" class="btn-gold mt-3"><i class="fas fa-paper-plane"></i> Kirim</button>
+            </form>
+
+            <div class="comments-list mt-5 text-left animate-box fade-up" id="wishes-container">
+                <p style="color:#aaa; text-align:center;">Memuat ucapan...</p>
+            </div>
+        </section>
+
+        <div class="wave-divider"><svg viewBox="0 0 1440 120"><path fill="#1E5436" fill-opacity="1" d="M0,64L80,69.3C160,75,320,85,480,80C640,75,800,53,960,48C1120,43,1280,53,1360,58.7L1440,64L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z"></path></svg></div>
+
+        <section class="section-light text-center" id="closing" style="padding-top: 20px; padding-bottom: 60px;">
+            <div class="hero-ornaments">
+                <i class="fab fa-envira o-1"></i>
+                <i class="fas fa-leaf o-2"></i>
+                <i class="fas fa-seedling o-3"></i>
+                <i class="fab fa-envira o-4"></i>
+            </div>
+
+            <div class="closing-frame-container animate-box zoom-in">
+                <div class="hero-frame">
+                    <img src="5.jpeg" alt="Couple">
+                </div>
+                <i class="fab fa-envira frame-overlap overlap-1"></i>
+                <i class="fas fa-leaf frame-overlap overlap-2"></i>
+            </div>
+
+            <h2 class="closing-title animate-box fade-up">Terima Kasih</h2>
+            <p class="closing-msg animate-box fade-up">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.<br><br>Atas kehadiran dan doa restunya, kami mengucapkan terima kasih.</p>
+            
+            <p class="closing-salam animate-box fade-up">Wassalamu'alaikum Wr. Wb.</p>
+            <h1 class="closing-names animate-box fade-up">Qurrota <span class="amp">&</span> Fajar</h1>
+            
+            <div class="title-divider animate-box fade-up" style="margin-top: 15px;"><span>✦</span></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with <i class="fas fa-heart"></i> by Sinopsis26</p>
+    </footer>
+
+    <div id="gift-modal" class="gift-modal">
+        <div class="modal-box">
+            <span class="close-modal">×</span>
+            <h3 class="modal-title" style="color:var(--primary); font-family:var(--f-serif);">Amplop Digital</h3>
+            <p class="modal-sub text-dark">Hadiah pernikahan dapat dikirim melalui:</p>
+            <div class="bank-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bank_Central_Asia.svg/1200px-Bank_Central_Asia.svg.png" class="bank-logo" alt="BCA">
+                <p class="acc-num mt-2" id="copy-bca">6155599484</p>
+                <p class="acc-name">QURROTA A'YUNIN NISA'</p>
+                <button onclick="copyToClipboard('copy-bca')" class="btn-primary small mt-2">Salin Rekening</button>
+            </div>
+            <div class="bank-card mt-3">
+                <img src="bni.png" class="bank-logo" alt="BNI">
+                <p class="acc-num mt-2" id="copy-bni">1373956611</p>
+                <p class="acc-name">ACHMAD FAJAR HIDAYATULLAH</p>
+                <button onclick="copyToClipboard('copy-bni')" class="btn-primary small mt-2">Salin Rekening</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="app-toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
